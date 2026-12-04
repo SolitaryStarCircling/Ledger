@@ -518,7 +518,7 @@ ledger/
 │   │           └── QuickEntryWidgetProvider.kt 快捷记账组件（2x1）
 │   ├── Cargo.toml / Cargo.lock
 │   └── tauri.conf.json           窗口、CSP、打包配置
-├── docs/                         截图（detail.png / account.png / stats.png）
+├── docs/                         截图（detail / account / stats / txdetail / catdetail / settings）
 ├── .trae/                        本地开发辅助目录（已由 .gitignore 排除）
 ├── README.md                     面向使用者与开发者的入口文档
 ├── ARCHITECTURE.md               本文件

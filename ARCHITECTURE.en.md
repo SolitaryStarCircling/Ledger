@@ -518,7 +518,7 @@ ledger/
 │   │           └── QuickEntryWidgetProvider.kt quick-entry widget (2x1)
 │   ├── Cargo.toml / Cargo.lock
 │   └── tauri.conf.json           window, CSP and bundling config
-├── docs/                         screenshots (detail.png / account.png / stats.png)
+├── docs/                         screenshots (detail / account / stats / txdetail / catdetail / settings)
 ├── .trae/                        local development helper directory (excluded by .gitignore)
 ├── README.md                     entry document for users and developers
 ├── ARCHITECTURE.md               this document (Chinese)

@@ -17,6 +17,10 @@
 |:---:|:---:|:---:|
 | <img src="./docs/detail.png" width="230" alt="明细页"/> | <img src="./docs/account.png" width="230" alt="记账面板"/> | <img src="./docs/stats.png" width="230" alt="财报页"/> |
 
+| 记录详情页 | 分类明细页 | 设置页 |
+|:---:|:---:|:---:|
+| <img src="./docs/txdetail.png" width="230" alt="记录详情页"/> | <img src="./docs/catdetail.png" width="230" alt="分类明细页"/> | <img src="./docs/settings.png" width="230" alt="设置页"/> |
+
 ---
 
 Ledger 是一款<strong>离线优先（offline-first）</strong>的个人记账工具。它把「数据主权」当作首要约束：账目写入本机 `ledger.sqlite`，没有账号体系、没有云同步、默认不发任何网络请求，断网状态与联网状态功能完全等价。
@@ -225,7 +229,7 @@ ledger/
 │   ├── gen/android/            Android 工程
 │   ├── Cargo.toml
 │   └── tauri.conf.json
-├── docs/                       截图（明细页 / 记账面板 / 财报页）
+├── docs/                       截图（明细页 / 记账面板 / 财报页 / 记录详情页 / 分类明细页 / 设置页）
 ├── ARCHITECTURE.md             架构文档（中文）：38 个命令契约 / 数据模型 / 设计取舍
 ├── ARCHITECTURE.en.md          架构文档（英文）
 ├── package.json
